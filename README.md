@@ -1,10 +1,12 @@
-# CNN e RNN com PyTorch
+# CNNs e RNNs
 
 Atividade 3 da disciplina de **Redes Neurais** – Universidade Estadual do Ceará (UECE).
 
+**Autor:** Francisco Cláudio da Silva Sena Filho
+
 Dois experimentos independentes com **PyTorch**: uma **Rede Neural Convolucional** para classificação de imagens e uma **Rede Neural Recorrente** para análise de sentimento, comparando RNN simples, LSTM e GRU.
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/f-claudiosena/CNN-e-RNN-com-PyTorch/blob/main/Atividade3_CNN_RNN_PyTorch.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/f-claudiosena/CNNs-e-RNNs/blob/main/Atividade3_CNN_RNN_PyTorch.ipynb)
 
 ## Conteúdo
 
